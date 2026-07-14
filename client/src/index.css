@@ -1,0 +1,285 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,sans-serif;
+}
+
+body{
+
+    background:linear-gradient(135deg,#4facfe,#00c6fb);
+
+    min-height:100vh;
+
+}
+
+.container{
+
+    max-width:600px;
+
+    margin:40px auto;
+
+    text-align:center;
+
+}
+
+.container h1{
+
+    color:white;
+
+    font-size:48px;
+
+    margin-bottom:35px;
+
+    white-space:nowrap;
+
+}
+
+.search-box{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:10px;
+
+    margin-bottom:30px;
+
+}
+
+.search-box input{
+
+    width:320px;
+
+    padding:14px 18px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:30px;
+
+    font-size:17px;
+
+}
+
+.search-box button{
+
+    padding:14px 28px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#0d6efd;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.search-box button:hover{
+
+    background:#0b5ed7;
+
+}
+
+.weather-card{
+
+    width:420px;
+
+    margin:auto;
+
+    background:#DCEEFF;
+
+    border-radius:25px;
+
+    padding:35px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+
+}
+
+.weather-card h2{
+
+    font-size:42px;
+
+    color:#222;
+
+}
+
+.weather-card img{
+
+    width:150px;
+
+}
+
+.weather-card h1{
+
+    font-size:68px;
+
+    color:#222;
+
+    margin:10px 0;
+
+}
+
+.description{
+
+    font-size:24px;
+
+    text-transform:capitalize;
+
+    color:#666;
+
+    margin-bottom:25px;
+
+}
+
+.details{
+
+    margin-top:15px;
+
+}
+
+.detail{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin:18px 0;
+
+}
+
+.left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    color:#444;
+
+    font-size:18px;
+
+}
+
+.icon{
+
+    font-size:28px;
+
+    color:#0d6efd;
+
+}
+
+.detail strong{
+
+    font-size:18px;
+
+    color:#111;
+
+}
+
+.welcome-card{
+
+    width:420px;
+
+    margin:auto;
+
+    background:#ffffff;
+
+    border-radius:25px;
+
+    padding:40px 30px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+
+    text-align:center;
+
+    animation:fadeIn .5s ease;
+
+}
+
+.welcome-card img{
+
+    width:150px;
+
+    margin-bottom:20px;
+
+}
+
+.welcome-card h2{
+
+    font-size:38px;
+
+    color:#1565C0;
+
+    margin-bottom:15px;
+
+}
+
+.welcome-card p{
+
+    font-size:20px;
+
+    color:#666;
+
+    line-height:1.6;
+
+    margin-bottom:25px;
+
+}
+
+.welcome-card button{
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#0D6EFD;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:not-allowed;
+
+    opacity:.8;
+
+}
+
+.welcome-text{
+    margin-top:20px;
+    color:#555;
+    font-size:18px;
+    line-height:1.5;
+}
+
+.search-box button:disabled{
+    background:#90caf9;
+    cursor:not-allowed;
+}
+
+.error-message{
+    width:420px;
+    margin:15px auto 25px;
+    padding:12px;
+    background:#ffe8e8;
+    color:#d32f2f;
+    border:1px solid #ffb3b3;
+    border-radius:12px;
+    font-size:18px;
+    font-weight:600;
+    text-align:center;
+}
